@@ -1,0 +1,21 @@
+# ninja log v5
+3531	3554	1794371389283029400	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	eb9fdce8ce38397a
+23	99	1794371385826909200	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	e132bd5de20d1064
+3477	3500	1794371389228555600	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	f73ec4ae00f883e6
+23	99	1794371385826909200	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	e132bd5de20d1064
+3503	3527	1794371389258602700	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	efb0e8d5f51b7dd4
+3450	3473	1794371389203859300	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	d1ec5a1a5e70b93a
+3477	3500	1794371389228555600	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	f73ec4ae00f883e6
+3588	3620	1794371389347588700	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate-complete	8f1b06436ae2a860
+3588	3620	1794371389347588700	CMakeFiles/googletest-populate-complete	8f1b06436ae2a860
+3559	3583	1794371389311540400	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	d0e1b45e40ae50a0
+3559	3583	1794371389311540400	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	d0e1b45e40ae50a0
+105	3419	1794371389150550100	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	52b3f58f31857a84
+3424	3446	1794371389176049400	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	39abdc87495253dc
+3503	3527	1794371389258602700	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	efb0e8d5f51b7dd4
+3588	3620	1794371389347588700	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	8f1b06436ae2a860
+3588	3620	1794371389347588700	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	8f1b06436ae2a860
+105	3419	1794371389150550100	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	52b3f58f31857a84
+3424	3446	1794371389176049400	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	39abdc87495253dc
+3531	3554	1794371389283029400	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	eb9fdce8ce38397a
+3450	3473	1794371389203859300	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	d1ec5a1a5e70b93a
